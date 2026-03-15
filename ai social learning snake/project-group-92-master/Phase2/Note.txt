@@ -1,0 +1,5 @@
+Current Logic:
+1.Clone the model from input
+2.Playing Game
+    For each action taken
+        Get reward based on previous

@@ -1,0 +1,4 @@
+Flask==2.3.2
+numpy==2.3.5
+pathfinding==1.0.18
+torch==2.1.1+cu121
